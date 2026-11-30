@@ -44,6 +44,22 @@
   </script>
 
   <link rel="stylesheet" href="assets/css/estilos.css" />
+  <style>
+    html {
+      scroll-padding-top: 0px !important;
+    }
+    main section[id],
+    footer {
+      scroll-margin-top: calc(var(--header-offset, 128px) - 25px) !important;
+    }
+    #inicio {
+      scroll-margin-top: 9999px !important;
+    }
+    #aviso-unidades,
+    #meios-comunicacao {
+      scroll-margin-top: calc(var(--header-offset, 128px) + 12px) !important;
+    }
+  </style>
 </head>
 
 <body class="antialiased selection:bg-escola-gold selection:text-escola-navy">
@@ -78,7 +94,7 @@
 
   <header class="bg-escola-navy text-white r-bottom-25 shadow-lg sticky top-[44px] sm:top-[48px] z-40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
-      <a href="#aviso-unidades" onclick="goToUnitsNotice(event)" class="flex items-center gap-3 group focus:outline-none">
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
         <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white p-1 shadow-md overflow-hidden flex items-center justify-center shrink-0 group-hover:scale-105 transition">
           <img
             src="Imagens/Logo/logo31demarco.png"
@@ -95,22 +111,22 @@
       </a>
 
       <nav aria-label="Navegação Principal" class="hidden xl:flex items-center gap-1.5">
-        <a href="#inicio" data-nav="inicio" onclick="selectNav(this)" class="nav-link active px-4 py-2.5 r-25 text-xs font-bold tracking-wide uppercase">
+        <a href="#inicio" data-nav="inicio" class="nav-link active px-3.5 py-2.5 r-25 text-xs font-bold tracking-wide uppercase">
           INÍCIO
         </a>
-        <a href="#sobre" data-nav="sobre" onclick="selectNav(this)" class="nav-link px-4 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
+        <a href="#sobre" data-nav="sobre" onclick="selectNav(this)" class="nav-link px-3.5 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
           SOBRE A ESCOLA
         </a>
-        <a href="#ensino" data-nav="ensino" onclick="selectNav(this)" class="nav-link px-4 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
+        <a href="#ensino" data-nav="ensino" onclick="selectNav(this)" class="nav-link px-3.5 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
           ENSINO
         </a>
-        <a href="#aee" data-nav="aee" onclick="selectNav(this)" class="nav-link px-4 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
+        <a href="#aee" data-nav="aee" onclick="selectNav(this)" class="nav-link px-3.5 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
           ATENDIMENTO ESPECIALIZADO
         </a>
-        <a href="#contato" data-nav="contato" onclick="selectNav(this)" class="nav-link px-4 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
+        <a href="#contato" data-nav="contato" class="nav-link px-3.5 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
           CONTATO
         </a>
-        <a href="#duvidas" data-nav="duvidas" onclick="selectNav(this)" class="nav-link px-4 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
+        <a href="#duvidas" data-nav="duvidas" onclick="selectNav(this)" class="nav-link px-3.5 py-2.5 r-25 text-xs font-bold tracking-wide uppercase hover:bg-white/10">
           DÚVIDAS FREQUENTES
         </a>
       </nav>
@@ -135,7 +151,7 @@
 
     <div id="mobile-menu" class="hidden xl:hidden px-4 pb-5 pt-2 border-t border-white/10">
       <nav class="flex flex-col gap-2" aria-label="Navegação Mobile">
-        <a href="#inicio" data-nav="inicio" onclick="selectNav(this); toggleMobileMenu(false)" class="nav-link active px-4 py-3 r-25 text-sm font-bold uppercase">
+        <a href="#inicio" data-nav="inicio" onclick="toggleMobileMenu(false)" class="nav-link active px-4 py-3 r-25 text-sm font-bold uppercase">
           INÍCIO
         </a>
         <a href="#sobre" data-nav="sobre" onclick="selectNav(this); toggleMobileMenu(false)" class="nav-link px-4 py-3 r-25 text-sm font-bold uppercase hover:bg-white/10">
@@ -147,7 +163,7 @@
         <a href="#aee" data-nav="aee" onclick="selectNav(this); toggleMobileMenu(false)" class="nav-link px-4 py-3 r-25 text-sm font-bold uppercase hover:bg-white/10">
           ATENDIMENTO ESPECIALIZADO
         </a>
-        <a href="#contato" data-nav="contato" onclick="selectNav(this); toggleMobileMenu(false)" class="nav-link px-4 py-3 r-25 text-sm font-bold uppercase hover:bg-white/10">
+        <a href="#contato" data-nav="contato" onclick="toggleMobileMenu(false)" class="nav-link px-4 py-3 r-25 text-sm font-bold uppercase hover:bg-white/10">
           CONTATO
         </a>
         <a href="#duvidas" data-nav="duvidas" onclick="selectNav(this); toggleMobileMenu(false)" class="nav-link px-4 py-3 r-25 text-sm font-bold uppercase hover:bg-white/10">
@@ -159,10 +175,10 @@
 
   <main id="conteudo-principal">
 
-    <section id="inicio" data-section="inicio" class="bg-gradient-to-b from-[#E5EFFB] via-[#F2F5FA] to-[#E8F2FC] pt-5 sm:pt-7">
+    <section id="inicio" data-section="inicio" class="scroll-mt-[116px] sm:scroll-mt-[128px] bg-gradient-to-b from-[#E5EFFB] via-[#F2F5FA] to-[#E8F2FC] pt-5 sm:pt-7">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        <div id="aviso-unidades" class="scroll-mt-36 mb-6 bg-white r-25 overflow-hidden shadow-md border-2 border-escola-royal/25 flex items-stretch">
+        <div id="aviso-unidades" class="scroll-mt-[126px] sm:scroll-mt-[140px] mb-6 bg-white r-25 overflow-hidden shadow-md border-2 border-escola-royal/25 flex items-stretch">
           <div class="w-3 sm:w-4 bg-escola-navy shrink-0" aria-hidden="true"></div>
           <div class="p-4 sm:p-6 flex-1 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
             <div class="flex items-start gap-4 flex-1">
@@ -426,7 +442,7 @@
       </div>
     </section>
 
-    <section id="sobre" data-section="sobre" class="bg-gradient-to-b from-[#F4F7FC] via-[#FFFFFF] to-[#EDF3FA] py-8 sm:py-11">
+    <section id="sobre" data-section="sobre" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-b from-[#F4F7FC] via-[#FFFFFF] to-[#EDF3FA] py-8 sm:py-11">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="bg-escola-navy text-white r-25 p-6 sm:p-8 shadow-md mb-6">
@@ -522,7 +538,7 @@
               </div>
             </div>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Alcançamos avanços constantes no <strong class="text-escola-navy">IDEB</strong> (<strong style="color: #6F3A06;">I</strong> – Índice, <strong style="color: #6F3A06;">D</strong> – de Desenvolvimento, <strong style="color: #6F3A06;">E</strong> – da Educação, <strong style="color: #6F3A06;">B</strong> – Básica), impulsionados pela <strong class="text-escola-navy">melhoria contínua do ensino</strong> em sala de aula, acompanhamento pedagógico individualizado e fortalecimento das <strong class="text-escola-navy">atividades extracurriculares</strong> de esporte, arte e tecnologia.
+              Alcançamos avanços constantes no <strong class="text-escola-navy">IDEB</strong> (<strong style="color: #6F3A06;">I</strong> – Índice, <strong style="color: #6F3A06;">D</strong> – de Desenvolvimento, <strong style="color: #6F3A06;">E</strong> – da Educação, <strong style="color: #6F3A06;">B</strong> – Básica), impulsionados pela <strong class="text-escola-navy">melhoria contínua do ensino</strong> em sala de aula e pelo fortalecimento das <strong class="text-escola-navy">atividades extracurriculares</strong> de esporte, arte e tecnologia.
             </p>
           </div>
 
@@ -552,7 +568,7 @@
       </div>
     </section>
 
-    <section id="galeria-fotos" data-section="sobre" class="bg-gradient-to-b from-[#E3EEFA] via-[#EDF4FC] to-[#E3EEFA] bg-pattern-dots py-10 sm:py-14 border-t border-escola-royal/15 overflow-hidden">
+    <section id="galeria-fotos" data-section="sobre" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-b from-[#E3EEFA] via-[#EDF4FC] to-[#E3EEFA] bg-pattern-dots py-10 sm:py-14 border-t border-escola-royal/15 overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="text-center max-w-2xl mx-auto mb-7 sm:mb-10">
@@ -593,11 +609,11 @@
             <img
               id="gallery-left-img"
               src="Imagens/AtividadesEstudantis/programacao-setas-anos-iniciais.jpeg"
-              alt="Foto anterior da galeria"
+              alt="Lógica e Algoritmos nos Anos Iniciais"
               loading="lazy"
               decoding="async"
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-              onerror="handlePhotoFallback(this, 'Lógica e Algoritmos', '#AA8407')"
+              onerror="handlePhotoFallback(this, 'Lógica e Algoritmos nos Anos Iniciais', '#AA8407')"
             />
             <div class="absolute inset-0 bg-escola-navy/25 group-hover:bg-escola-navy/10 transition flex items-center justify-center">
               <span class="opacity-0 group-hover:opacity-100 transition bg-escola-navy/90 text-white text-xs font-extrabold px-3 py-1.5 r-25 shadow-md">
@@ -609,23 +625,21 @@
           <div
             id="gallery-center-card"
             style="border-color: #3DADF2;"
-            class="w-full md:flex-[1.8] max-w-xl aspect-[4/3] sm:aspect-[16/10] md:aspect-auto md:h-80 lg:h-96 r-25 overflow-hidden border-[4px] sm:border-[5px] shadow-2xl transition-all duration-300 bg-slate-900 relative"
+            class="w-full md:flex-[1.8] max-w-xl aspect-[4/3] sm:aspect-[16/10] md:aspect-auto md:h-80 lg:h-96 r-25 overflow-hidden border-[4px] sm:border-[5px] shadow-2xl transition-colors duration-300 bg-slate-900 relative"
           >
             <img
               id="gallery-center-img"
-              src="Imagens/AtividadesEstudantis/aula-leitura-digitacao.jpeg"
-              alt="Leitura Interpretativa e Digitação"
-              loading="lazy"
-              decoding="async"
-              class="w-full h-full object-cover transition-all duration-300"
-              onerror="handlePhotoFallback(this, 'Leitura Interpretativa e Digitação', '#3DADF2')"
+              src="Imagens/AtividadesEstudantis/aulao-manda-bem-9ano.jpg"
+              alt="Aulão Manda Bem (9º Ano)"
+              class="absolute inset-0 w-full h-full object-cover transition-opacity duration-300"
+              onerror="handlePhotoFallback(this, 'Aulão Manda Bem (9º Ano)', '#3DADF2')"
             />
             <span
               id="gallery-counter-badge"
               style="background-color: #3DADF2;"
               class="absolute top-3.5 right-3.5 text-white text-xs font-extrabold px-3.5 py-1 r-25 shadow-md"
             >
-              1 / 10
+              1 / 17
             </span>
           </div>
 
@@ -642,11 +656,11 @@
             <img
               id="gallery-right-img"
               src="Imagens/AtividadesEstudantis/oficina-robotica-circuitos.jpeg"
-              alt="Próxima foto da galeria"
+              alt="Oficina de Robótica e Circuitos"
               loading="lazy"
               decoding="async"
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-              onerror="handlePhotoFallback(this, 'Oficina de Robótica', '#AA8407')"
+              onerror="handlePhotoFallback(this, 'Oficina de Robótica e Circuitos', '#AA8407')"
             />
             <div class="absolute inset-0 bg-escola-navy/25 group-hover:bg-escola-navy/10 transition flex items-center justify-center">
               <span class="opacity-0 group-hover:opacity-100 transition bg-escola-navy/90 text-white text-xs font-extrabold px-3 py-1.5 r-25 shadow-md">
@@ -700,13 +714,13 @@
             style="color: #167BB8;"
             class="text-xl sm:text-2xl font-extrabold tracking-tight transition-colors duration-300"
           >
-            Leitura Interpretativa e Digitação
+            Aulão Manda Bem (9º Ano)
           </h3>
           <p
             id="gallery-desc"
             class="text-sm sm:text-base text-slate-700 mt-2 leading-relaxed"
           >
-            Estudantes exercitam a <strong style="color: #167BB8;">compreensão textual e a escrita digital</strong> respondendo a atividades interativas de interpretação de fábulas no laboratório.
+            Estudantes do 9º ano participam do <strong style="color: #167BB8;">Aulão Manda Bem</strong>, revisando conteúdos essenciais com foco, dedicação e preparação para as avaliações.
           </p>
 
           <div id="gallery-dots" class="flex items-center justify-center gap-2 mt-5" aria-label="Selecionar foto da galeria"></div>
@@ -715,7 +729,7 @@
       </div>
     </section>
 
-    <section id="premiacoes" data-section="sobre" class="scroll-mt-28 bg-gradient-to-br from-[#122244] via-escola-navy to-[#1B3870] text-white py-8 sm:py-11">
+    <section id="premiacoes" data-section="sobre" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-br from-[#122244] via-escola-navy to-[#1B3870] text-white py-8 sm:py-11">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="text-center max-w-2xl mx-auto mb-8">
@@ -801,7 +815,7 @@
       </div>
     </section>
 
-    <section id="ensino" data-section="ensino" class="bg-gradient-to-b from-[#EEF4FB] via-[#F4F7FC] to-[#E7F0FA] py-8 sm:py-11">
+    <section id="ensino" data-section="ensino" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-b from-[#EEF4FB] via-[#F4F7FC] to-[#E7F0FA] py-8 sm:py-11">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="text-center max-w-3xl mx-auto mb-8">
@@ -1209,7 +1223,7 @@
       </div>
     </section>
 
-    <section id="aee" data-section="aee" style="background-color: #AA8407;" class="bg-gradient-to-br from-[#8F6D04] via-[#AA8407] to-[#BE960E] py-12 sm:py-16 lg:py-20 border-t border-white/20">
+    <section id="aee" data-section="aee" style="background-color: #AA8407;" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-br from-[#8F6D04] via-[#AA8407] to-[#BE960E] py-12 sm:py-16 lg:py-20 border-t border-white/20">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="bg-white r-25 shadow-2xl border-2 border-white/70 overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
@@ -1331,7 +1345,7 @@
       </div>
     </section>
 
-    <section id="estrutura" data-section="ensino" class="bg-gradient-to-b from-[#F3F6FB] via-[#EBF2FA] to-[#F5F8FC] py-8 sm:py-11 border-t border-slate-200/70">
+    <section id="estrutura" data-section="ensino" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-b from-[#F3F6FB] via-[#EBF2FA] to-[#F5F8FC] py-8 sm:py-11 border-t border-slate-200/70">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="mb-6">
@@ -1494,7 +1508,7 @@
       </div>
     </section>
 
-    <section id="extracurricular" data-section="ensino" style="background-color: #182E59;" class="bg-gradient-to-br from-[#132548] via-[#182E59] to-[#1F3B70] py-10 sm:py-14 border-t border-white/15">
+    <section id="extracurricular" data-section="ensino" style="background-color: #182E59;" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-br from-[#132548] via-[#182E59] to-[#1F3B70] py-10 sm:py-14 border-t border-white/15">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="mb-8">
@@ -1505,102 +1519,194 @@
             Atividades Extracurriculares
           </h2>
           <p class="text-sm sm:text-base text-white/85 mt-2 leading-relaxed max-w-3xl">
-            Acreditamos no desenvolvimento integral do estudante. Corpo e mente saudáveis através de esportes, artes e dança.
+            Acreditamos no desenvolvimento integral do estudante. Selecione uma das oficinas abaixo para explorar os registros de esportes, artes, cultura popular e tecnologia.
           </p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <div class="lg:col-span-6 flex flex-col justify-between gap-4">
+          <div class="lg:col-span-6 flex flex-col justify-between gap-3.5" role="tablist" aria-label="Categorias de Atividades Extracurriculares">
 
-            <div style="border-color: rgba(186, 99, 13, 0.45);" class="hover-lift bg-[#FDF6F0] r-25 overflow-hidden flex items-stretch border-2 shadow-lg">
-              <div style="background-color: #BA630D;" class="w-3 sm:w-4 shrink-0" aria-hidden="true"></div>
-              <div class="p-4 sm:p-5 flex items-center gap-4 flex-1">
-                <div style="background-color: rgba(186, 99, 13, 0.12);" class="w-12 h-12 sm:w-14 sm:h-14 p-2.5 r-25 flex items-center justify-center shrink-0">
+            <button
+              type="button"
+              data-extra-cat="0"
+              data-theme="yellow"
+              onclick="selectExtraCategory(0)"
+              aria-pressed="true"
+              class="extra-card active w-full r-25 overflow-hidden flex items-stretch text-left focus:outline-none focus:ring-4 focus:ring-escola-gold"
+            >
+              <span class="extra-card-bar w-3 sm:w-3.5 shrink-0" aria-hidden="true"></span>
+              <span class="p-4 flex items-center gap-3.5 sm:gap-4 flex-1">
+                <span class="extra-card-icon-box w-12 h-12 sm:w-14 sm:h-14 p-2.5 r-25 flex items-center justify-center shrink-0">
                   <img
                     src="Imagens/Icones/extra-esportes.png"
                     alt="Ícone de Esportes e Jogos Escolares"
                     loading="lazy"
                     decoding="async"
-                    data-color="#BA630D"
-                    style="filter: brightness(0) saturate(100%) invert(43%) sepia(83%) saturate(1650%) hue-rotate(12deg) brightness(93%) contrast(94%);"
-                    class="w-7 h-7 sm:w-8 sm:h-8 object-contain block"
+                    class="extra-card-icon w-7 h-7 sm:w-8 sm:h-8 object-contain block"
                     onerror="handleIconFallback(this, 'sports')"
                   />
-                </div>
-                <div>
-                  <h3 style="color: #BA630D;" class="font-extrabold text-base sm:text-lg leading-snug">Esportes e Jogos Escolares</h3>
-                  <p class="text-xs sm:text-sm mt-1 text-slate-700 leading-relaxed">
-                    Treinamentos de <strong style="color: #BA630D;">futebol/futsal</strong> e atividades físicas focados em disciplina, saúde e trabalho em equipe.
-                  </p>
-                </div>
-              </div>
-            </div>
+                </span>
+                <span class="flex-1 min-w-0">
+                  <span class="extra-card-title block font-extrabold text-base sm:text-lg leading-snug">
+                    Esportes e Jogos Escolares
+                  </span>
+                  <span class="extra-card-desc block text-xs sm:text-sm mt-1 leading-relaxed">
+                    Treinamentos de <strong class="extra-card-strong">futebol/futsal</strong>, gincanas e atividades físicas focados em disciplina, saúde e trabalho em equipe.
+                  </span>
+                </span>
+                <span class="extra-card-arrow w-8 h-8 rounded-full flex items-center justify-center shrink-0 text-base font-extrabold" aria-hidden="true">›</span>
+              </span>
+            </button>
 
-            <div style="border-color: rgba(61, 173, 242, 0.45);" class="hover-lift bg-[#F2FAFE] r-25 overflow-hidden flex items-stretch border-2 shadow-lg">
-              <div style="background-color: #3DADF2;" class="w-3 sm:w-4 shrink-0" aria-hidden="true"></div>
-              <div class="p-4 sm:p-5 flex items-center gap-4 flex-1">
-                <div style="background-color: rgba(61, 173, 242, 0.14);" class="w-12 h-12 sm:w-14 sm:h-14 p-2.5 r-25 flex items-center justify-center shrink-0">
+            <button
+              type="button"
+              data-extra-cat="1"
+              data-theme="blue"
+              onclick="selectExtraCategory(1)"
+              aria-pressed="false"
+              class="extra-card w-full r-25 overflow-hidden flex items-stretch text-left focus:outline-none focus:ring-4 focus:ring-escola-sky"
+            >
+              <span class="extra-card-bar w-3 sm:w-3.5 shrink-0" aria-hidden="true"></span>
+              <span class="p-4 flex items-center gap-3.5 sm:gap-4 flex-1">
+                <span class="extra-card-icon-box w-12 h-12 sm:w-14 sm:h-14 p-2.5 r-25 flex items-center justify-center shrink-0">
                   <img
                     src="Imagens/Icones/extra-artes-musica.png"
                     alt="Ícone de Artes e Música"
                     loading="lazy"
                     decoding="async"
-                    data-color="#3DADF2"
-                    style="filter: brightness(0) saturate(100%) invert(61%) sepia(63%) saturate(2340%) hue-rotate(166deg) brightness(98%) contrast(92%);"
-                    class="w-7 h-7 sm:w-8 sm:h-8 object-contain block"
+                    class="extra-card-icon w-7 h-7 sm:w-8 sm:h-8 object-contain block"
                     onerror="handleIconFallback(this, 'art')"
                   />
-                </div>
-                <div>
-                  <h3 style="color: #167BB8;" class="font-extrabold text-base sm:text-lg leading-snug">Artes e Música</h3>
-                  <p class="text-xs sm:text-sm mt-1 text-slate-700 leading-relaxed">
-                    Oficinas criativas de <strong style="color: #167BB8;">pintura, expressão artística e musicalidade</strong> para estimular a sensibilidade cultural.
-                  </p>
-                </div>
-              </div>
-            </div>
+                </span>
+                <span class="flex-1 min-w-0">
+                  <span class="extra-card-title block font-extrabold text-base sm:text-lg leading-snug">
+                    Artes e Música
+                  </span>
+                  <span class="extra-card-desc block text-xs sm:text-sm mt-1 leading-relaxed">
+                    Oficinas criativas de <strong class="extra-card-strong">pintura, percussão, expressão artística e musicalidade</strong> para estimular a sensibilidade cultural.
+                  </span>
+                </span>
+                <span class="extra-card-arrow w-8 h-8 rounded-full flex items-center justify-center shrink-0 text-base font-extrabold" aria-hidden="true">›</span>
+              </span>
+            </button>
 
-            <div style="border-color: rgba(24, 80, 4, 0.45);" class="hover-lift bg-[#F4FAF2] r-25 overflow-hidden flex items-stretch border-2 shadow-lg">
-              <div style="background-color: #185004;" class="w-3 sm:w-4 shrink-0" aria-hidden="true"></div>
-              <div class="p-4 sm:p-5 flex items-center gap-4 flex-1">
-                <div style="background-color: rgba(24, 80, 4, 0.12);" class="w-12 h-12 sm:w-14 sm:h-14 p-2.5 r-25 flex items-center justify-center shrink-0">
+            <button
+              type="button"
+              data-extra-cat="2"
+              data-theme="green"
+              onclick="selectExtraCategory(2)"
+              aria-pressed="false"
+              class="extra-card w-full r-25 overflow-hidden flex items-stretch text-left focus:outline-none focus:ring-4 focus:ring-[#4ADE80]"
+            >
+              <span class="extra-card-bar w-3 sm:w-3.5 shrink-0" aria-hidden="true"></span>
+              <span class="p-4 flex items-center gap-3.5 sm:gap-4 flex-1">
+                <span class="extra-card-icon-box w-12 h-12 sm:w-14 sm:h-14 p-2.5 r-25 flex items-center justify-center shrink-0">
                   <img
                     src="Imagens/Icones/extra-danca-cultura.png"
                     alt="Ícone de Dança e Cultura Popular"
                     loading="lazy"
                     decoding="async"
-                    data-color="#185004"
-                    style="filter: brightness(0) saturate(100%) invert(18%) sepia(85%) saturate(2400%) hue-rotate(66deg) brightness(88%) contrast(98%);"
-                    class="w-7 h-7 sm:w-8 sm:h-8 object-contain block"
+                    class="extra-card-icon w-7 h-7 sm:w-8 sm:h-8 object-contain block"
                     onerror="handleIconFallback(this, 'dance')"
                   />
-                </div>
-                <div>
-                  <h3 style="color: #185004;" class="font-extrabold text-base sm:text-lg leading-snug">Dança e Cultura Popular</h3>
-                  <p class="text-xs sm:text-sm mt-1 text-slate-700 leading-relaxed">
-                    <strong style="color: #185004;">Coreografias, ritmos nordestinos</strong> e apresentações em eventos cívicos e festivais escolares.
-                  </p>
-                </div>
-              </div>
-            </div>
+                </span>
+                <span class="flex-1 min-w-0">
+                  <span class="extra-card-title block font-extrabold text-base sm:text-lg leading-snug">
+                    Dança e Cultura Popular
+                  </span>
+                  <span class="extra-card-desc block text-xs sm:text-sm mt-1 leading-relaxed">
+                    <strong class="extra-card-strong">Coreografias, ritmos nordestinos</strong> e apresentações em eventos cívicos e festivais escolares.
+                  </span>
+                </span>
+                <span class="extra-card-arrow w-8 h-8 rounded-full flex items-center justify-center shrink-0 text-base font-extrabold" aria-hidden="true">›</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              data-extra-cat="3"
+              data-theme="orange"
+              onclick="selectExtraCategory(3)"
+              aria-pressed="false"
+              class="extra-card w-full r-25 overflow-hidden flex items-stretch text-left focus:outline-none focus:ring-4 focus:ring-[#F08A24]"
+            >
+              <span class="extra-card-bar w-3 sm:w-3.5 shrink-0" aria-hidden="true"></span>
+              <span class="p-4 flex items-center gap-3.5 sm:gap-4 flex-1">
+                <span class="extra-card-icon-box w-12 h-12 sm:w-14 sm:h-14 p-2.5 r-25 flex items-center justify-center shrink-0">
+                  <img
+                    src="Imagens/Icones/circuito.png"
+                    alt="Ícone de Eletrônica e Arduino"
+                    loading="lazy"
+                    decoding="async"
+                    class="extra-card-icon w-7 h-7 sm:w-8 sm:h-8 object-contain block"
+                    onerror="handleIconFallback(this, 'circuito')"
+                  />
+                </span>
+                <span class="flex-1 min-w-0">
+                  <span class="flex flex-wrap items-center gap-2">
+                    <span class="extra-card-title font-extrabold text-base sm:text-lg leading-snug">
+                      Eletrônica e Arduino
+                    </span>
+                    <span class="inline-flex items-center bg-[#BA630D] text-white text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow-xs">
+                      Destaque
+                    </span>
+                  </span>
+                  <span class="extra-card-desc block text-xs sm:text-sm mt-1 leading-relaxed">
+                    Oficinas práticas de <strong class="extra-card-strong">circuitos eletrônicos, lógica de programação, Arduino</strong> e montagem de protótipos robóticos.
+                  </span>
+                </span>
+                <span class="extra-card-arrow w-8 h-8 rounded-full flex items-center justify-center shrink-0 text-base font-extrabold" aria-hidden="true">›</span>
+              </span>
+            </button>
 
           </div>
 
           <div class="lg:col-span-6 flex">
-            <div class="relative w-full h-[300px] sm:h-[360px] lg:h-full lg:min-h-[300px] r-25 overflow-hidden shadow-2xl border-2 border-white/25 bg-[#0F1E3C]">
+            <div
+              id="extra-showcase-frame"
+              data-theme="yellow"
+              class="extra-showcase-frame relative w-full h-[340px] sm:h-[420px] lg:h-full lg:min-h-[450px] r-25 overflow-hidden shadow-2xl border-2 bg-[#0F1E3C]"
+            >
               <img
                 id="extra-carousel-img"
-                src="Imagens/AtividadesExtraCurriculares/kits-robotica-componentes.jpeg"
-                alt="Alunos em Atividades Extracurriculares"
-                loading="lazy"
-                decoding="async"
-                class="lg:absolute lg:inset-0 w-full h-full object-cover object-center transition-opacity duration-700"
-                onerror="handlePhotoFallback(this, 'Oficinas de Robótica e Tecnologia', '#182E59')"
+                src="Imagens/AtividadesExtraCurriculares/gincana-dia-do-estudante.jpg"
+                alt="Esportes e Jogos Escolares"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500"
+                onerror="handlePhotoFallback(this, 'Esportes e Jogos Escolares', '#AA8407')"
               />
-              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D1A36]/95 via-[#182E59]/70 to-transparent p-5 text-white">
-                <span id="extra-carousel-tag" class="inline-block bg-escola-gold text-escola-navy text-xs font-extrabold uppercase tracking-wider px-3.5 py-1 r-25 shadow-sm mb-1.5">
-                  Kits de Robótica e Componentes Eletrônicos
+
+              <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0A1429]/90 via-[#0A1429]/35 to-transparent pointer-events-none"></div>
+
+              <div class="absolute top-4 right-4 z-20 flex items-center gap-2">
+                <button
+                  type="button"
+                  onclick="changeExtraSlide(-1)"
+                  aria-label="Foto anterior das atividades extracurriculares"
+                  class="extra-nav-btn btn-press w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#0F1E3C]/80 hover:bg-escola-navy text-white border border-white/25 backdrop-blur-md flex items-center justify-center shadow-lg focus:outline-none focus:ring-2 focus:ring-escola-gold"
+                >
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  onclick="changeExtraSlide(1)"
+                  aria-label="Próxima foto das atividades extracurriculares"
+                  class="extra-nav-btn btn-press w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#0F1E3C]/80 hover:bg-escola-navy text-white border border-white/25 backdrop-blur-md flex items-center justify-center shadow-lg focus:outline-none focus:ring-2 focus:ring-escola-gold"
+                >
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="absolute inset-x-0 bottom-0 z-20 p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+                <span id="showcase-badge" class="extra-showcase-badge inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg">
+                  <span class="w-2 h-2 rounded-full bg-current shrink-0"></span>
+                  <span id="showcase-badge-text">Esportes e Jogos Escolares</span>
                 </span>
+
+                <div id="extra-showcase-dots" class="flex items-center gap-1.5" aria-label="Selecionar foto das atividades extracurriculares"></div>
               </div>
             </div>
           </div>
@@ -1609,7 +1715,7 @@
       </div>
     </section>
 
-    <section id="contato" data-section="contato" class="bg-gradient-to-b from-[#E6EFFA] via-[#F1F5FB] to-[#E3ECF8] py-8 sm:py-11 border-t border-slate-200/80">
+    <section id="contato" data-section="contato" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-b from-[#E6EFFA] via-[#F1F5FB] to-[#E3ECF8] py-8 sm:py-11 border-t border-slate-200/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="bg-escola-navy text-white text-center py-4 px-6 r-25 shadow-md mb-6">
@@ -1722,7 +1828,7 @@
           </div>
         </div>
 
-        <div id="meios-comunicacao" class="scroll-mt-32 bg-white r-25 overflow-hidden shadow-md border border-slate-200/80">
+        <div id="meios-comunicacao" class="scroll-mt-[126px] sm:scroll-mt-[140px] bg-white r-25 overflow-hidden shadow-md border border-slate-200/80">
           <div class="bg-gradient-to-r from-escola-navy via-escola-royal to-escola-navy text-white text-center py-4 px-6 r-bottom-25 shadow-sm">
             <h2 class="text-2xl sm:text-3xl font-extrabold tracking-widest uppercase text-white">
               MEIOS DE COMUNICAÇÃO
@@ -1861,14 +1967,14 @@
       </div>
     </section>
 
-    <section id="duvidas" data-section="duvidas" class="bg-gradient-to-br from-[#DEEFFC] via-[#ECF6FE] to-[#E0F0FC] py-8 sm:py-11 border-t border-escola-sky/25">
+    <section id="duvidas" data-section="duvidas" class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-br from-[#DEEFFC] via-[#ECF6FE] to-[#E0F0FC] py-8 sm:py-11 border-t border-escola-sky/25">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="text-center mb-7">
           <span class="text-xs font-extrabold uppercase tracking-widest text-escola-royal">Central de Ajuda aos Pais e Alunos</span>
           <h2 class="text-2xl sm:text-4xl font-extrabold text-escola-navy mt-1">Dúvidas Frequentes</h2>
           <p class="text-sm sm:text-base text-slate-600 mt-2">
-            Respostas rápidas sobre matrículas, locais de aula, Atendimento Especializado (AEE) e turnos.
+            Respostas rápidas sobre declarações, histórico escolar, locais de aula, Atendimento Especializado (AEE) e turnos.
           </p>
         </div>
 
@@ -1923,19 +2029,51 @@
 
           <div class="faq-item bg-white r-25 border-2 border-escola-royal/20 hover:border-escola-royal/45 shadow-sm overflow-hidden transition-colors">
             <button type="button" onclick="toggleFaq(this)" aria-expanded="false" class="w-full text-left px-6 py-4 flex items-center justify-between gap-4 font-extrabold text-escola-navy text-base sm:text-lg focus:outline-none">
-              <span>5. Quais documentos são necessários para realizar a matrícula?</span>
+              <span>5. Como solicitar Declarações (Bolsa Família, trabalho ou comprovação de escolaridade)?</span>
               <span class="faq-chevron w-8 h-8 r-25 bg-escola-navy text-white flex items-center justify-center transition-transform duration-300 shrink-0 text-xs">▼</span>
             </button>
             <div class="faq-answer px-6 text-sm sm:text-base text-slate-700 leading-relaxed">
-              <div class="pb-4 pt-1 border-t border-slate-100">
-                Para efetivar a matrícula na Secretaria, apresente: <strong class="text-escola-navy">Certidão de Nascimento ou RG do estudante, CPF, Cartão do SUS, Cartão de Vacinação atualizado, Comprovante de Residência, Declaração/Histórico Escolar</strong> e documentos pessoais do responsável.
+              <div class="pb-4 pt-1 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span>
+                  As declarações para <strong class="text-escola-navy">Bolsa Família, trabalho ou comprovação de escolaridade</strong> são emitidas pela Secretaria Escolar com <strong class="text-escola-green">entrega imediata no momento da solicitação</strong>. Para mais informações ou envio de solicitações, utilize também o e-mail institucional
+                  <a href="mailto:esc.31demarco@educacao.arapiraca.al.gov.br" class="text-escola-royal font-extrabold underline hover:text-escola-navy break-all">esc.31demarco@educacao.arapiraca.al.gov.br</a>.
+                </span>
+                <button
+                  type="button"
+                  onclick="copyTextValue('esc.31demarco@educacao.arapiraca.al.gov.br', 'E-mail institucional copiado!')"
+                  class="btn-press shrink-0 bg-escola-navy text-white text-xs font-extrabold uppercase tracking-wider px-4 py-2.5 r-25 shadow-xs"
+                >
+                  Copiar E-mail
+                </button>
               </div>
             </div>
           </div>
 
           <div class="faq-item bg-white r-25 border-2 border-escola-royal/20 hover:border-escola-royal/45 shadow-sm overflow-hidden transition-colors">
             <button type="button" onclick="toggleFaq(this)" aria-expanded="false" class="w-full text-left px-6 py-4 flex items-center justify-between gap-4 font-extrabold text-escola-navy text-base sm:text-lg focus:outline-none">
-              <span>6. Qual é o Código INEP da Escola Municipal 31 de Março?</span>
+              <span>6. Qual é o prazo para solicitação e entrega do Histórico Escolar?</span>
+              <span class="faq-chevron w-8 h-8 r-25 bg-escola-navy text-white flex items-center justify-center transition-transform duration-300 shrink-0 text-xs">▼</span>
+            </button>
+            <div class="faq-answer px-6 text-sm sm:text-base text-slate-700 leading-relaxed">
+              <div class="pb-4 pt-1 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span>
+                  A emissão do <strong class="text-escola-navy">Histórico Escolar</strong> tem o prazo de <strong class="text-escola-royal">5 dias</strong> para entrega. Para estudantes <strong class="text-escola-navy">menores de 18 anos</strong>, o documento é entregue exclusivamente ao <strong class="text-escola-navy">pai ou responsável legal</strong>. Caso precise de orientações prévias, entre em contato pelo e-mail
+                  <a href="mailto:esc.31demarco@educacao.arapiraca.al.gov.br" class="text-escola-royal font-extrabold underline hover:text-escola-navy break-all">esc.31demarco@educacao.arapiraca.al.gov.br</a>.
+                </span>
+                <button
+                  type="button"
+                  onclick="copyTextValue('esc.31demarco@educacao.arapiraca.al.gov.br', 'E-mail institucional copiado!')"
+                  class="btn-press shrink-0 bg-escola-navy text-white text-xs font-extrabold uppercase tracking-wider px-4 py-2.5 r-25 shadow-xs"
+                >
+                  Copiar E-mail
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white r-25 border-2 border-escola-royal/20 hover:border-escola-royal/45 shadow-sm overflow-hidden transition-colors">
+            <button type="button" onclick="toggleFaq(this)" aria-expanded="false" class="w-full text-left px-6 py-4 flex items-center justify-between gap-4 font-extrabold text-escola-navy text-base sm:text-lg focus:outline-none">
+              <span>7. Qual é o Código INEP da Escola Municipal 31 de Março?</span>
               <span class="faq-chevron w-8 h-8 r-25 bg-escola-navy text-white flex items-center justify-center transition-transform duration-300 shrink-0 text-xs">▼</span>
             </button>
             <div class="faq-answer px-6 text-sm sm:text-base text-slate-700 leading-relaxed">
@@ -1960,7 +2098,7 @@
 
   </main>
 
-  <footer class="bg-gradient-to-br from-escola-navy via-escola-royal to-escola-navy text-white r-top-25 pt-10 pb-7 relative overflow-hidden">
+  <footer class="scroll-mt-[92px] sm:scroll-mt-[104px] bg-gradient-to-br from-escola-navy via-escola-royal to-escola-navy text-white r-top-25 pt-10 pb-7 relative overflow-hidden">
     <svg class="absolute top-0 inset-x-0 w-full h-8 text-white/5 pointer-events-none" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
       <path fill="currentColor" d="M0,32 C360,80 1080,0 1440,48 L1440,0 L0,0 Z"></path>
     </svg>
@@ -2072,7 +2210,7 @@
         </div>
 
         <div style="border-color: #AA8407;" class="flex-1 min-w-0 max-w-[260px] sm:max-w-[320px] h-[270px] sm:h-[360px] r-25 overflow-hidden bg-[#05080F] border-4 shadow-2xl p-3 flex items-center justify-center">
-          <img id="trophy-curr-img" src="Imagens/Trofeús/trofeu1.png" alt="Troféu em destaque" loading="lazy" decoding="async" class="w-full h-full object-contain transition-all duration-300" onerror="handlePhotoFallback(this, 'Troféu em Destaque', '#AA8407')" />
+          <img id="trophy-curr-img" src="Imagens/Trofeús/trofeu1.png" alt="Troféu em destaque" class="w-full h-full object-contain transition-opacity duration-300" onerror="handlePhotoFallback(this, 'Troféu em Destaque', '#AA8407')" />
         </div>
 
         <div onclick="changeTrophy(1)" class="hidden lg:block w-[160px] xl:w-[176px] h-[210px] xl:h-[224px] r-25 overflow-hidden bg-[#0A0F1A] border-2 border-slate-300 cursor-pointer blur-[2px] opacity-65 scale-90 transition-all p-2 shrink-0">
@@ -2169,5 +2307,83 @@
   </div>
 
   <script src="assets/js/script.js" defer></script>
+  <script>
+    (function () {
+      function getHeaderBottom() {
+        var a11yBar = document.getElementById('a11y-bar');
+        var header = document.querySelector('header');
+        var headerRow = header ? header.firstElementChild : null;
+        var stickyTop = header ? parseFloat(window.getComputedStyle(header).top) : 0;
+        if (isNaN(stickyTop) || stickyTop <= 0) {
+          stickyTop = a11yBar ? a11yBar.offsetHeight : 0;
+        }
+        var rowHeight = headerRow ? headerRow.offsetHeight : (header ? header.offsetHeight : 80);
+        return Math.round(stickyTop + rowHeight);
+      }
+
+      function syncHeaderOffset() {
+        document.documentElement.style.setProperty('--header-offset', getHeaderBottom() + 'px');
+      }
+
+      function scrollToAnchor(hash, smooth) {
+        if (!hash || hash === '#') return;
+        var targetId = hash.slice(1);
+        var target = document.getElementById(targetId);
+        if (!target) return;
+
+        syncHeaderOffset();
+        var headerBottom = getHeaderBottom();
+        var targetTop = target.getBoundingClientRect().top + window.pageYOffset;
+        var finalTop = 0;
+
+        if (targetId === 'inicio') {
+          finalTop = 0;
+        } else if (targetId === 'aviso-unidades' || targetId === 'meios-comunicacao') {
+          finalTop = Math.max(0, targetTop - headerBottom - 12);
+        } else {
+          finalTop = Math.max(0, targetTop - (headerBottom - 25));
+        }
+
+        window.scrollTo({
+          top: finalTop,
+          behavior: smooth ? 'smooth' : 'auto'
+        });
+      }
+
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+        var hash = link.getAttribute('href');
+        if (!hash || hash === '#') return;
+        if (!document.getElementById(hash.slice(1))) return;
+
+        event.preventDefault();
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, '', hash);
+        }
+        window.requestAnimationFrame(function () {
+          scrollToAnchor(hash, true);
+        });
+      }, true);
+
+      window.addEventListener('resize', syncHeaderOffset);
+      window.addEventListener('load', function () {
+        syncHeaderOffset();
+        if (window.location.hash) {
+          scrollToAnchor(window.location.hash, false);
+        }
+      });
+
+      if (typeof ResizeObserver !== 'undefined') {
+        var ro = new ResizeObserver(syncHeaderOffset);
+        var a11yEl = document.getElementById('a11y-bar');
+        var headerEl = document.querySelector('header');
+        if (a11yEl) ro.observe(a11yEl);
+        if (headerEl && headerEl.firstElementChild) ro.observe(headerEl.firstElementChild);
+      }
+
+      syncHeaderOffset();
+    })();
+  </script>
 </body>
 </html>
