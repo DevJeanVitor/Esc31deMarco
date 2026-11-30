@@ -8,14 +8,15 @@ const SVG_ICONS = {
   doc: '<svg class="w-6 h-6 text-[#182E59]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M9 13h6M9 17h4"/></svg>',
   school: '<svg class="w-6 h-6 text-[#182E59]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V9l7-4 7 4v12M9 21v-6h6v6"/></svg>',
   robot: '<svg class="w-6 h-6 text-[#1F438C]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>',
+  circuito: '<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><rect x="10" y="10" width="4" height="4" rx="0.5"/><path stroke-linecap="round" d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>',
   check: '<svg class="w-4 h-4 text-[#185004]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>',
   checkRoyal: '<svg class="w-4 h-4 text-[#1F438C]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>',
   checkOrange: '<svg class="w-4 h-4 text-[#BA630D]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>',
   trophy: '<svg class="w-7 h-7 text-[#AA8407]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4zM5 6H3v2a3 3 0 003 3M19 6h2v2a3 3 0 01-3 3"/></svg>',
   science: '<svg class="w-6 h-6 text-[#185004]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v5l-5 9a2 2 0 001.7 3h10.6a2 2 0 001.7-3l-5-9V3"/></svg>',
-  sports: '<svg class="w-6 h-6 text-[#BA630D]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>',
-  art: '<svg class="w-6 h-6 text-[#3DADF2]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.2" fill="currentColor"/><circle cx="14" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="14" r="1.2" fill="currentColor"/></svg>',
-  dance: '<svg class="w-6 h-6 text-[#185004]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M7 10l5 2 5-3M12 12v5l-3 4M12 17l4 3"/></svg>',
+  sports: '<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>',
+  art: '<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.2" fill="currentColor"/><circle cx="14" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="14" r="1.2" fill="currentColor"/></svg>',
+  dance: '<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M7 10l5 2 5-3M12 12v5l-3 4M12 17l4 3"/></svg>',
   book: '<svg class="w-6 h-6 text-[#A67208]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 016.5 17H20M4 4.5A2.5 2.5 0 016.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15z"/></svg>',
   heart: '<svg class="w-5 h-5 text-[#AA8407]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5A5.5 5.5 0 0112 6a5.5 5.5 0 019.5 6.5C19 16.65 12 21 12 21z"/></svg>',
   care: '<svg class="w-6 h-6 text-[#1F438C]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path stroke-linecap="round" d="M5 20v-2a5 5 0 0110 0v2"/></svg>',
@@ -60,14 +61,8 @@ function getAltMediaPaths(rawSrc) {
   if (rawSrc.indexOf('gremio-estudantil.png') !== -1 && rawSrc.indexOf('.png.png') === -1) {
     candidates.push(rawSrc + '.png');
   }
-  if (rawSrc.indexOf('aula-leitura-digitacao.jpg') !== -1 && rawSrc.indexOf('.jpg.jpeg') === -1) {
-    candidates.push(rawSrc + '.jpeg');
-  }
   if (rawSrc.indexOf('Trofeús/') !== -1) {
     candidates.push(rawSrc.replace('Trofeús/', 'Trofeus/'));
-  }
-  if (rawSrc.indexOf('logo31demarco') !== -1) {
-    candidates.push(rawSrc.replace('logo31demarco', 'logo31demarco'));
   }
   if (/\.jpg$/i.test(rawSrc)) {
     candidates.push(rawSrc.replace(/\.jpg$/i, '.jpeg'));
@@ -231,72 +226,138 @@ function toggleMobileMenu(forceState) {
 
 const galleryPhotos = [
   {
-    img: 'Imagens/AtividadesEstudantis/aula-leitura-digitacao.jpeg',
+    img: 'Imagens/AtividadesEstudantis/aulao-manda-bem-9ano.jpg',
     color: '#3DADF2',
     textColor: '#167BB8',
-    title: 'Leitura Interpretativa e Digitação',
-    desc: 'Estudantes exercitam a <strong style="color: #167BB8;">compreensão textual e a escrita digital</strong> respondendo a atividades interativas de interpretação de fábulas no laboratório.'
+    objectPosition: 'center 30%',
+    title: 'Aulão Manda Bem (9º Ano)',
+    desc: 'Estudantes do 9º ano participam do <strong style="color: #167BB8;">Aulão Manda Bem</strong>, revisando conteúdos essenciais com foco, dedicação e preparação para as avaliações.'
   },
   {
     img: 'Imagens/AtividadesEstudantis/oficina-robotica-circuitos.jpeg',
     color: '#AA8407',
     textColor: '#8A6A05',
+    objectPosition: 'center center',
     title: 'Oficina de Robótica e Circuitos',
     desc: 'Alunos realizam a <strong style="color: #8A6A05;">montagem prática de circuitos eletrônicos</strong>, conectando LEDs, sensores e placas em matrizes de contato (<em>protoboards</em>).'
   },
   {
-    img: 'Imagens/AtividadesEstudantis/aulas-arduino-uno.jpeg',
+    img: 'Imagens/AtividadesEstudantis/reuniao-interdisciplinar-melhoria-continua.jpeg',
     color: '#BA630D',
     textColor: '#BA630D',
-    title: 'Simulação e Prática com Arduino Uno',
-    desc: 'Vivência tecnológica que integra <strong style="color: #BA630D;">simulação computacional e prototipagem eletrônica</strong> para desenvolver o raciocínio lógico e a resolução de problemas.'
+    objectPosition: 'center 68%',
+    title: 'Reuniões Interdisciplinares e Melhoria Contínua',
+    desc: 'Encontros periódicos da equipe escolar para <strong style="color: #BA630D;">alinhamento interdisciplinar, troca de experiências e melhoria contínua</strong> das práticas pedagógicas e dos resultados de aprendizagem.'
   },
   {
-    img: 'Imagens/AtividadesEstudantis/aulas-digitacao.jpeg',
+    img: 'Imagens/AtividadesEstudantis/momento-caee.jpg',
     color: '#182E59',
     textColor: '#182E59',
-    title: 'Alfabetização Digital e Digitação',
-    desc: 'Práticas guiadas no computador para desenvolver <strong style="color: #182E59;">agilidade, postura correta e domínio do teclado</strong> desde os primeiros anos escolares.'
-  },
-  {
-    img: 'Imagens/AtividadesEstudantis/aulas-programacao-blocos-codeorg.jpeg',
-    color: '#3DADF2',
-    textColor: '#167BB8',
-    title: 'Programação em Blocos com Code.org',
-    desc: 'Introdução à lógica de programação por meio de <strong style="color: #167BB8;">desafios visuais em blocos</strong>, estimulando a criatividade e o <strong style="color: #167BB8;">pensamento computacional</strong>.'
-  },
-  {
-    img: 'Imagens/AtividadesEstudantis/pratica-robotica-arduino.jpeg',
-    color: '#AA8407',
-    textColor: '#8A6A05',
-    title: 'Robótica Educacional na Prática',
-    desc: 'Trabalho colaborativo no laboratório onde os estudantes testam <strong style="color: #8A6A05;">componentes eletrônicos e automação</strong> com kits de robótica.'
-  },
-  {
-    img: 'Imagens/AtividadesEstudantis/aulas-dinamicas-kahoot.jpeg',
-    color: '#BA630D',
-    textColor: '#BA630D',
-    title: 'Aprendizagem Gamificada com Kahoot!',
-    desc: 'Revisão de conteúdos de forma interativa e participativa, fortalecendo a <strong style="color: #BA630D;">consciência fonológica, a atenção e o engajamento</strong> da turma.'
+    objectPosition: 'center 25%',
+    title: 'Momento CAEE e Atendimento Especializado',
+    desc: 'Atividades e vivências do <strong style="color: #182E59;">Centro de Atendimento Educacional Especializado (CAEE)</strong>, promovendo inclusão, estímulo cognitivo e acompanhamento individualizado.'
   },
   {
     img: 'Imagens/AtividadesEstudantis/aula-sobre-microscopio.jpeg',
+    color: '#3DADF2',
+    textColor: '#167BB8',
+    objectPosition: 'center center',
+    title: 'Exploração Científica no Microscópio',
+    desc: 'Aulas práticas no Laboratório de Ciências para <strong style="color: #167BB8;">observação microscópica e investigação</strong>, conectando a teoria dos livros à experimentação.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/momentos-acolhimento-inclusao-1.jpg',
+    color: '#AA8407',
+    textColor: '#8A6A05',
+    objectPosition: 'center 25%',
+    title: 'Momentos de Acolhimento e Inclusão',
+    desc: 'Ações pedagógicas voltadas ao <strong style="color: #8A6A05;">acolhimento, empatia e inclusão escolar</strong>, fortalecendo o respeito às diferenças e o convívio harmonioso entre os estudantes.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/plantao-pedagogico.jpg',
+    color: '#BA630D',
+    textColor: '#BA630D',
+    objectPosition: 'center 20%',
+    title: 'Plantão Pedagógico e Parceria com as Famílias',
+    desc: 'Momento de diálogo individualizado que fortalece o <strong style="color: #BA630D;">vínculo entre escola e família</strong> no acompanhamento contínuo do desenvolvimento de cada estudante.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/aulas-dinamicas-kahoot.jpeg',
     color: '#182E59',
     textColor: '#182E59',
-    title: 'Exploração Científica no Microscópio',
-    desc: 'Aulas práticas no Laboratório de Ciências para <strong style="color: #182E59;">observação microscópica e investigação</strong>, conectando a teoria dos livros à experimentação.'
+    objectPosition: 'center center',
+    title: 'Aprendizagem Gamificada com Kahoot!',
+    desc: 'Revisão de conteúdos de forma interativa e participativa, fortalecendo a <strong style="color: #182E59;">consciência fonológica, a atenção e o engajamento</strong> da turma.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/momentos-acolhimento-inclusao-2.jpg',
+    color: '#3DADF2',
+    textColor: '#167BB8',
+    objectPosition: 'center 25%',
+    title: 'Vivências de Integração e Acolhimento',
+    desc: 'Dinâmicas coletivas que incentivam a <strong style="color: #167BB8;">participação ativa, o pertencimento e o apoio mútuo</strong> no cotidiano da comunidade escolar.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/conselho-escolar.jpg',
+    color: '#AA8407',
+    textColor: '#8A6A05',
+    objectPosition: 'center 30%',
+    title: 'Gestão Democrática e Conselho Escolar',
+    desc: 'Participação ativa de gestores, docentes, funcionários e comunidade nas <strong style="color: #8A6A05;">decisões coletivas e transparentes</strong> em prol da qualidade da educação pública.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/aulas-programacao-blocos-codeorg.jpeg',
+    color: '#BA630D',
+    textColor: '#BA630D',
+    objectPosition: 'center center',
+    title: 'Programação em Blocos com Code.org',
+    desc: 'Introdução à lógica de programação por meio de <strong style="color: #BA630D;">desafios visuais em blocos</strong>, estimulando a criatividade e o <strong style="color: #BA630D;">pensamento computacional</strong>.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/montagem-circuitos-prototipo-robo.jpeg',
+    color: '#182E59',
+    textColor: '#182E59',
+    objectPosition: 'center center',
+    title: 'Montagem de Circuitos e Protótipo de Robô',
+    desc: 'Construção prática de <strong style="color: #182E59;">protótipos robóticos e conexões eletrônicas</strong> em equipe, aplicando conceitos de engenharia, sensores e automação.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/ato-civico-dia-da-bandeira.jpg',
+    color: '#3DADF2',
+    textColor: '#167BB8',
+    objectPosition: 'center 25%',
+    title: 'Civismo e Cidadania — Dia da Bandeira',
+    desc: 'Vivência cívica com os estudantes celebrando o <strong style="color: #167BB8;">respeito aos símbolos nacionais, os valores éticos e a formação cidadã</strong> no ambiente escolar.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/aulas-digitacao.jpeg',
+    color: '#AA8407',
+    textColor: '#8A6A05',
+    objectPosition: 'center center',
+    title: 'Alfabetização Digital e Digitação',
+    desc: 'Práticas guiadas no computador para desenvolver <strong style="color: #8A6A05;">agilidade, postura correta e domínio do teclado</strong> desde os primeiros anos escolares.'
+  },
+  {
+    img: 'Imagens/AtividadesEstudantis/oficina-colaborativa-simulacao-arduino.jpeg',
+    color: '#BA630D',
+    textColor: '#BA630D',
+    objectPosition: 'center center',
+    title: 'Oficina Colaborativa e Simulação com Arduino',
+    desc: 'Trabalho colaborativo no laboratório com <strong style="color: #BA630D;">simulação de circuitos e programação em Arduino</strong>, testando soluções antes da montagem física.'
   },
   {
     img: 'Imagens/AtividadesEstudantis/aulas-coordenacao-motora.jpeg',
-    color: '#3DADF2',
-    textColor: '#167BB8',
+    color: '#182E59',
+    textColor: '#182E59',
+    objectPosition: 'center center',
     title: 'Jogos Educativos e Coordenação Motora',
-    desc: 'Atividades lúdicas digitais que estimulam a <strong style="color: #167BB8;">coordenação motora fina, a percepção visual e a familiarização</strong> com o uso do mouse.'
+    desc: 'Atividades lúdicas digitais que estimulam a <strong style="color: #182E59;">coordenação motora fina, a percepção visual e a familiarização</strong> com o uso do mouse.'
   },
   {
     img: 'Imagens/AtividadesEstudantis/programacao-setas-anos-iniciais.jpeg',
     color: '#AA8407',
     textColor: '#8A6A05',
+    objectPosition: 'center center',
     title: 'Lógica e Algoritmos nos Anos Iniciais',
     desc: 'Primeiros passos na programação utilizando <strong style="color: #8A6A05;">comandos direcionais por setas</strong>, desenvolvendo orientação espacial e sequência lógica de forma divertida.'
   }
@@ -326,6 +387,7 @@ function renderPhotoGallery() {
   if (leftCard && leftImg) {
     leftCard.style.borderColor = prevItem.color;
     leftImg.removeAttribute('data-try');
+    leftImg.style.objectPosition = prevItem.objectPosition || 'center center';
     leftImg.onerror = function() { handlePhotoFallback(this, prevItem.title, prevItem.color); };
     leftImg.src = prevItem.img;
     leftImg.alt = prevItem.title;
@@ -333,6 +395,7 @@ function renderPhotoGallery() {
   if (centerCard && centerImg) {
     centerCard.style.borderColor = currItem.color;
     centerImg.removeAttribute('data-try');
+    centerImg.style.objectPosition = currItem.objectPosition || 'center center';
     centerImg.onerror = function() { handlePhotoFallback(this, currItem.title, currItem.color); };
     centerImg.src = currItem.img;
     centerImg.alt = currItem.title;
@@ -340,6 +403,7 @@ function renderPhotoGallery() {
   if (rightCard && rightImg) {
     rightCard.style.borderColor = nextItem.color;
     rightImg.removeAttribute('data-try');
+    rightImg.style.objectPosition = nextItem.objectPosition || 'center center';
     rightImg.onerror = function() { handlePhotoFallback(this, nextItem.title, nextItem.color); };
     rightImg.src = nextItem.img;
     rightImg.alt = nextItem.title;
@@ -671,63 +735,177 @@ function focusStructureCard(idx) {
 
 const extraSlides = [
   {
-    img: 'Imagens/AtividadesExtraCurriculares/kits-robotica-componentes.jpeg',
-    tag: 'Kits de Robótica e Componentes Eletrônicos',
-    label: 'Placas Arduino, protoboards, sensores ultrassônicos, servomotores, displays e resistores nas oficinas práticas.'
+    cat: 0,
+    theme: 'yellow',
+    badge: 'Esportes e Jogos Escolares',
+    fallbackColor: '#AA8407',
+    img: 'Imagens/AtividadesExtraCurriculares/gincana-dia-do-estudante.jpg',
+    alt: 'Gincana e jogos esportivos no Dia do Estudante',
+    objectPosition: 'center 30%'
   },
   {
-    img: 'Imagens/AtividadesExtraCurriculares/oficina-logica-programacao.jpg',
-    tag: 'Lógica de Programação e Pensamento Computacional',
-    label: 'Desenvolvimento do raciocínio lógico por meio de desafios visuais de programação e padrões em grade no laboratório.'
+    cat: 1,
+    theme: 'blue',
+    badge: 'Artes e Música',
+    fallbackColor: '#1F438C',
+    img: 'Imagens/AtividadesExtraCurriculares/consciencia-negra-percussao.jpg',
+    alt: 'Apresentação musical com percussão na Consciência Negra',
+    objectPosition: 'center 25%'
   },
   {
-    img: 'Imagens/AtividadesExtraCurriculares/simulacao-circuitos-wokwi.jpeg',
-    tag: 'Simulação Digital de Circuitos no Wokwi',
-    label: 'Estudantes projetam e testam circuitos eletrônicos com Arduino Uno e LEDs em ambiente virtual antes da montagem física.'
+    cat: 2,
+    theme: 'green',
+    badge: 'Dança e Cultura Popular',
+    fallbackColor: '#185004',
+    img: 'Imagens/AtividadesExtraCurriculares/consciencia-negra-danca.jpg',
+    alt: 'Apresentação de dança e expressão cultural',
+    objectPosition: 'center 25%'
   },
   {
-    img: 'Imagens/AtividadesExtraCurriculares/oficina-colaborativa-simulacao-arduino.jpeg',
-    tag: 'Prática Colaborativa de Eletrônica e Arduino',
-    label: 'Trabalho em equipe no laboratório de informática, unindo criatividade e experimentação digital com microcontroladores.'
+    cat: 2,
+    theme: 'green',
+    badge: 'Dança e Cultura Popular',
+    fallbackColor: '#185004',
+    img: 'Imagens/AtividadesExtraCurriculares/comemoracao-dia-da-bandeira.jpg',
+    alt: 'Apresentação cívica e cultural no Dia da Bandeira',
+    objectPosition: 'center 20%'
   },
   {
+    cat: 3,
+    theme: 'orange',
+    badge: 'Eletrônica e Arduino',
+    fallbackColor: '#BA630D',
+    img: 'Imagens/AtividadesExtraCurriculares/montagem-circuitos-prototipo-robo.jpeg',
+    alt: 'Montagem física de circuitos e protótipo robótico',
+    objectPosition: 'center center'
+  },
+  {
+    cat: 3,
+    theme: 'orange',
+    badge: 'Eletrônica e Arduino',
+    fallbackColor: '#BA630D',
+    img: 'Imagens/AtividadesExtraCurriculares/oficina-logica-programacao.jpeg',
+    alt: 'Oficina de lógica de programação no laboratório',
+    objectPosition: 'center center'
+  },
+  {
+    cat: 3,
+    theme: 'orange',
+    badge: 'Eletrônica e Arduino',
+    fallbackColor: '#BA630D',
     img: 'Imagens/AtividadesExtraCurriculares/programacao-arduino-ide-leds.jpeg',
-    tag: 'Codificação na Arduino IDE e Automação com LEDs',
-    label: 'Programação em linguagem C++ na Arduino IDE integrada à bancada física para controle sequencial de LEDs.'
+    alt: 'Programação na Arduino IDE e automação com LEDs',
+    objectPosition: 'center center'
   },
   {
-    img: 'Imagens/AtividadesExtraCurriculares/montagem-circuitos-prototipo-robo.jpg',
-    tag: 'Montagem Física de Circuitos e Protótipo Robótico',
-    label: 'Mão na massa em equipe: montagem de circuitos em protoboards com sensores e integração com protótipo de robô móvel.'
+    cat: 3,
+    theme: 'orange',
+    badge: 'Eletrônica e Arduino',
+    fallbackColor: '#BA630D',
+    img: 'Imagens/AtividadesExtraCurriculares/kits-robotica-componentes.jpeg',
+    alt: 'Kits de robótica e componentes eletrônicos Arduino',
+    objectPosition: 'center center'
   }
 ];
 let extraIdx = 0;
+let extraAutoTimer = null;
+let extraSwitchTimer = null;
 
-function startExtraAutoCarousel() {
+function renderExtraShowcase(animate) {
+  const item = extraSlides[extraIdx];
+  const frameEl = document.getElementById('extra-showcase-frame');
   const imgEl = document.getElementById('extra-carousel-img');
-  const tagEl = document.getElementById('extra-carousel-tag');
-  const labelEl = document.getElementById('extra-carousel-label');
-  if (!imgEl) return;
+  const badgeTextEl = document.getElementById('showcase-badge-text');
+  const dotsWrap = document.getElementById('extra-showcase-dots');
+  if (!item || !imgEl) return;
 
-  if (extraSlides.length > 1) {
-    preloadImage(extraSlides[1].img);
+  const nextPreloadIdx = (extraIdx + 1) % extraSlides.length;
+  preloadImage(extraSlides[nextPreloadIdx].img);
+
+  if (frameEl) {
+    frameEl.setAttribute('data-theme', item.theme);
+  }
+  if (badgeTextEl) {
+    badgeTextEl.textContent = item.badge;
   }
 
-  setInterval(() => {
+  document.querySelectorAll('.extra-card').forEach(card => {
+    const cardCat = Number(card.getAttribute('data-extra-cat'));
+    const isActive = cardCat === item.cat;
+    card.classList.toggle('active', isActive);
+    card.setAttribute('aria-pressed', String(isActive));
+  });
+
+  if (dotsWrap) {
+    dotsWrap.innerHTML = extraSlides.map((slide, idx) => {
+      const activeClass = idx === extraIdx ? ' active' : '';
+      return '<button type="button" onclick="goToExtraSlide(' + idx + ')" aria-label="Ver foto ' + (idx + 1) + ': ' + slide.badge + '" class="extra-dot' + activeClass + '"></button>';
+    }).join('');
+  }
+
+  clearTimeout(extraSwitchTimer);
+  const applyImage = () => {
+    imgEl.removeAttribute('data-try');
+    imgEl.onload = function() {
+      this.classList.remove('is-switching');
+    };
+    imgEl.onerror = function() {
+      this.classList.remove('is-switching');
+      handlePhotoFallback(this, item.badge, item.fallbackColor);
+    };
+    imgEl.style.objectPosition = item.objectPosition || 'center center';
+    imgEl.alt = item.alt;
+    imgEl.src = item.img;
+    if (imgEl.complete && imgEl.naturalWidth > 0) {
+      imgEl.classList.remove('is-switching');
+    }
+  };
+
+  if (animate) {
+    imgEl.classList.add('is-switching');
+    extraSwitchTimer = setTimeout(applyImage, 180);
+  } else {
+    imgEl.classList.remove('is-switching');
+    applyImage();
+  }
+}
+
+function startExtraAutoCarousel() {
+  clearInterval(extraAutoTimer);
+  extraAutoTimer = setInterval(() => {
     extraIdx = (extraIdx + 1) % extraSlides.length;
-    const nextPreloadIdx = (extraIdx + 1) % extraSlides.length;
-    const item = extraSlides[extraIdx];
-    preloadImage(extraSlides[nextPreloadIdx].img);
-    imgEl.style.opacity = '0.25';
-    setTimeout(() => {
-      imgEl.removeAttribute('data-try');
-      imgEl.onerror = function() { handlePhotoFallback(this, item.tag, '#182E59'); };
-      imgEl.src = item.img;
-      if (tagEl) tagEl.textContent = item.tag;
-      if (labelEl) labelEl.textContent = item.label;
-      imgEl.style.opacity = '1';
-    }, 300);
-  }, 3800);
+    renderExtraShowcase(true);
+  }, 4500);
+}
+
+function selectExtraCategory(catIdx) {
+  const catSlides = [];
+  extraSlides.forEach((slide, idx) => {
+    if (slide.cat === catIdx) catSlides.push(idx);
+  });
+  if (!catSlides.length) return;
+
+  const currentPosInCat = catSlides.indexOf(extraIdx);
+  if (currentPosInCat !== -1 && catSlides.length > 1) {
+    extraIdx = catSlides[(currentPosInCat + 1) % catSlides.length];
+  } else {
+    extraIdx = catSlides[0];
+  }
+  renderExtraShowcase(true);
+  startExtraAutoCarousel();
+}
+
+function changeExtraSlide(delta) {
+  extraIdx = (extraIdx + delta + extraSlides.length) % extraSlides.length;
+  renderExtraShowcase(true);
+  startExtraAutoCarousel();
+}
+
+function goToExtraSlide(index) {
+  if (index < 0 || index >= extraSlides.length) return;
+  extraIdx = index;
+  renderExtraShowcase(true);
+  startExtraAutoCarousel();
 }
 
 const unitsData = {
@@ -915,6 +1093,20 @@ window.addEventListener('DOMContentLoaded', () => {
       }, { passive: true });
     }
 
+    const extraFrame = document.getElementById('extra-showcase-frame');
+    if (extraFrame) {
+      let extraStartX = 0;
+      extraFrame.addEventListener('touchstart', (e) => {
+        extraStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      extraFrame.addEventListener('touchend', (e) => {
+        const diff = e.changedTouches[0].screenX - extraStartX;
+        if (Math.abs(diff) > 40) {
+          changeExtraSlide(diff < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+    }
+
     const trophyModal = document.getElementById('trophy-modal');
     if (trophyModal) {
       let trophyStartX = 0;
@@ -929,7 +1121,13 @@ window.addEventListener('DOMContentLoaded', () => {
       }, { passive: true });
     }
 
-    const sections = document.querySelectorAll('section[data-section]');
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        selectNav(link);
+      });
+    });
+
+    const sections = document.querySelectorAll('[data-section]');
     if ('IntersectionObserver' in window) {
       const sectionObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -943,9 +1141,10 @@ window.addEventListener('DOMContentLoaded', () => {
       }, { rootMargin: '-35% 0px -55% 0px' });
       sections.forEach(sec => sectionObserver.observe(sec));
     }
-
+    
     updateStructureFocus(false);
     startStructureAutoPlay();
+    renderExtraShowcase(false);
     startExtraAutoCarousel();
   } catch (err) {}
 });
@@ -958,4 +1157,3 @@ document.addEventListener('keydown', (e) => {
     closeModalityModal();
   }
 });
-
