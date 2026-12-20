@@ -1,10 +1,12 @@
 # Escola Municipal 31 de Março — Site Institucional
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
+<p align="left">
+  <img src="https://cdn.simpleicons.org/html5" alt="HTML5" title="HTML5" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css" alt="CSS3" title="CSS3" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" title="JavaScript" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind CSS" title="Tailwind CSS" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github" alt="GitHub Pages" title="GitHub Pages" height="36" />
+</p>
 
 Plataforma institucional estática da **Escola Municipal 31 de Março** (**Arapiraca - AL** | Código INEP: `27017311`), desenvolvida para centralizar informações acadêmicas, estrutura escolar, atendimento inclusivo, localização das unidades e canais de atendimento à comunidade.
 
