@@ -13,6 +13,9 @@ Plataforma institucional estática da **Escola Municipal 31 de Março** (**Arapi
 > [!NOTE]
 > Este documento também funciona como **manual de manutenção** para futuras alterações de **endereço físico e link do Google Maps** (Sede e Anexo), **telefones da Secretaria e Coordenação** (número exibido, botão copiar e WhatsApp) e **e-mail institucional**.
 
+> [!TIP]
+> Link para acessar o site: 
+
 ---
 
 ## Índice
